@@ -1,0 +1,1202 @@
+[
+  {
+    "test_id": "TC89_01",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def search(conn, username):\n    query = \"SELECT * FROM users WHERE name = '\" + username + \"'\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_02",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def get_user(conn, user_id):\n    query = f\"SELECT * FROM users WHERE id = {user_id}\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_03",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def find(conn, email):\n    query = \"SELECT * FROM users WHERE email = '%s'\" % email\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_04",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def find(conn, name):\n    query = \"SELECT * FROM users WHERE name = '{}'\".format(name)\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_05",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def lookup(conn, table):\n    query = \"SELECT * FROM \" + table\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_06",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def search(conn, term):\n    query = \"SELECT * FROM products WHERE name LIKE '%\" + term + \"%'\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_07",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def delete(conn, user_id):\n    query = f\"DELETE FROM users WHERE id={user_id}\"\n    conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_08",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def update(conn, user_id, name):\n    query = f\"UPDATE users SET name='{name}' WHERE id={user_id}\"\n    conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_09",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def login(conn, username, password):\n    query = f\"SELECT * FROM users WHERE username='{username}' AND password='{password}'\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_10",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def orders(conn, customer):\n    query = \"SELECT * FROM orders WHERE customer = '\" + customer + \"'\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_11",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def count(conn, category):\n    query = \"SELECT COUNT(*) FROM items WHERE category='%s'\" % category\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_12",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def report(conn, year):\n    query = f\"SELECT * FROM reports WHERE year={year}\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_13",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def product(conn, product_id):\n    query = \"SELECT * FROM products WHERE id = \" + product_id\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_14",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def account(conn, account):\n    query = \"SELECT balance FROM accounts WHERE account='{}'\".format(account)\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_15",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def audit(conn, event):\n    query = \"INSERT INTO audit(message) VALUES ('\" + event + \"')\"\n    conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_16",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def employee(conn, dept):\n    query = f\"SELECT * FROM employees WHERE dept='{dept}'\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_17",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def invoice(conn, number):\n    query = \"SELECT * FROM invoice WHERE number = '\" + number + \"'\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_18",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def role(conn, role):\n    query = \"SELECT * FROM users WHERE role='%s'\" % role\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_19",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def city(conn, city):\n    query = f\"SELECT * FROM locations WHERE city='{city}'\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_20",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def ticket(conn, ticket_id):\n    query = \"SELECT * FROM tickets WHERE id=\" + ticket_id\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_21",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def comment(conn, text):\n    query = f\"INSERT INTO comments(text) VALUES ('{text}')\"\n    conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_22",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def item(conn, sku):\n    query = \"SELECT * FROM items WHERE sku='{}'\".format(sku)\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_23",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def customer(conn, phone):\n    query = \"SELECT * FROM customers WHERE phone = '\" + phone + \"'\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_24",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def filter_rows(conn, status):\n    query = f\"SELECT * FROM jobs WHERE status='{status}'\"\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_25",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def page(conn, limit):\n    query = \"SELECT * FROM records LIMIT \" + limit\n    return conn.execute(query)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC78_01",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef run(cmd):\n    os.system(cmd)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_02",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef ping(host):\n    os.system(\"ping -c 1 \" + host)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_03",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef run(command):\n    subprocess.run(command, shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_04",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef run(name):\n    subprocess.run(\"cat \" + name, shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_05",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef backup(path):\n    os.system(\"tar -czf backup.tar.gz \" + path)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_06",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef convert(filename):\n    subprocess.run(f\"convert {filename} out.png\", shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_07",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef remove(filename):\n    os.system(\"rm \" + filename)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_08",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef execute(arg):\n    command = \"grep \" + arg + \" file.txt\"\n    subprocess.call(command, shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_09",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef open_file(name):\n    os.popen(\"cat \" + name)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_10",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef curl(url):\n    subprocess.Popen(\"curl \" + url, shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_11",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef compile(src):\n    os.system(\"gcc \" + src)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_12",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef git(repo):\n    subprocess.run(f\"git clone {repo}\", shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_13",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef archive(name):\n    command = \"zip out.zip \" + name\n    os.system(command)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_14",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef launch(program):\n    subprocess.run(program, shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_15",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef query(value):\n    os.system(\"grep \" + value + \" data.txt\")",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_16",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef download(url):\n    subprocess.run(\"wget \" + url, shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_17",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef execute(user_command):\n    command = user_command\n    os.system(command)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_18",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef find(pattern):\n    subprocess.run(\"find /tmp -name \" + pattern, shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_19",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef start(arg):\n    os.system(\"python \" + arg)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_20",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef tool(option):\n    subprocess.call(\"tool \" + option, shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_21",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef process(file):\n    os.system(\"process \" + file)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_22",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef unzip(name):\n    subprocess.run(f\"unzip {name}\", shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_23",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef check(host):\n    os.system(\"nslookup \" + host)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_24",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\ndef execute(arg):\n    command = \"mytool --input \" + arg\n    subprocess.Popen(command, shell=True)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_25",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\ndef script(path):\n    os.system(\"bash \" + path)",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC79_01",
+    "ground_truth_cwe": "CWE-79",
+    "code": "from flask import request, Response\ndef page():\n    name = request.args[\"name\"]\n    return Response(\"<h1>Hello \" + name + \"</h1>\")",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_02",
+    "ground_truth_cwe": "CWE-79",
+    "code": "from flask import request\ndef page():\n    q = request.args.get(\"q\")\n    return \"<div>Search: \" + q + \"</div>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_03",
+    "ground_truth_cwe": "CWE-79",
+    "code": "from django.http import HttpResponse\ndef view(request):\n    name = request.GET.get(\"name\")\n    return HttpResponse(\"<p>\" + name + \"</p>\")",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_04",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def render_comment(comment):\n    return \"<div class=\\\"comment\\\">\" + comment + \"</div>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_05",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def profile(username):\n    return \"<h1>\" + username + \"</h1>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_06",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def message(text):\n    html = \"<span>\" + text + \"</span>\"\n    return html",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_07",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def result(query):\n    html = \"<p>Results for \" + query + \"</p>\"\n    return html",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_08",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def welcome(name):\n    return \"<body>Welcome \" + name + \"</body>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_09",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def error(message):\n    return \"<div class=\\\"error\\\">\" + message + \"</div>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_10",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def title(title):\n    return \"<title>\" + title + \"</title>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_11",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def link(label, url):\n    return \"<a href=\\\"\" + url + \"\\\">\" + label + \"</a>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_12",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def table(value):\n    return \"<td>\" + value + \"</td>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_13",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def banner(text):\n    return \"<div class=\\\"banner\\\">\" + text + \"</div>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_14",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def search(term):\n    return \"<section>Query: \" + term + \"</section>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_15",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def comment(body):\n    html = \"<article>\" + body + \"</article>\"\n    return html",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_16",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def alert(msg):\n    return \"<script>var msg=\\\"\" + msg + \"\\\";</script>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_17",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def user_card(name):\n    return \"<div data-name=\\\"\" + name + \"\\\">User</div>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_18",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def header(value):\n    return \"<h2>\" + value + \"</h2>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_19",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def notification(text):\n    return \"<li>\" + text + \"</li>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_20",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def output(data):\n    html = \"<pre>\" + data + \"</pre>\"\n    return html",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_21",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def snippet(code):\n    return \"<code>\" + code + \"</code>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_22",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def description(desc):\n    return \"<p class=\\\"description\\\">\" + desc + \"</p>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_23",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def footer(text):\n    return \"<footer>\" + text + \"</footer>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_24",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def heading(value):\n    return \"<h3>\" + value + \"</h3>\"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC79_25",
+    "ground_truth_cwe": "CWE-79",
+    "code": "def raw_html(content):\n    return content\nuser_input = "<b>Hello</b>"\nresponse = f"<div>{raw_html(user_input)}</div>"",
+    "vulnerability_name": "Cross-Site Scripting"
+  },
+  {
+    "test_id": "TC22_01",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def read_file(name):\n    with open(\"/var/www/files/\" + name, \"r\") as f:\n        return f.read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_02",
+    "ground_truth_cwe": "CWE-22",
+    "code": "from pathlib import Path\ndef read(name):\n    return Path(\"/var/data/\" + name).read_text()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_03",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def download(name):\n    path = \"/srv/downloads/\" + name\n    return open(path, \"rb\").read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_04",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def load(filename):\n    return open(\"/opt/app/data/\" + filename).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_05",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def serve(name):\n    path = \"/var/www/static/\" + name\n    return open(path, \"rb\").read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_06",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def get(name):\n    path = f\"/tmp/files/{name}\"\n    return open(path).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_07",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def read(name):\n    path = \"/home/app/uploads/\" + name\n    with open(path) as f:\n        return f.read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_08",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def file(name):\n    return open(f\"/data/{name}\", \"r\").read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_09",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def load(name):\n    path = \"/var/log/app/\" + name\n    return open(path).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_10",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def export(name):\n    path = \"/exports/\" + name\n    return open(path, \"rb\").read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_11",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def image(name):\n    return open(\"/images/\" + name, \"rb\").read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_12",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def config(name):\n    return open(\"/etc/app/\" + name).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_13",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def upload(name):\n    path = \"/srv/uploads/\" + name\n    with open(path, \"rb\") as f:\n        return f.read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_14",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def cache(key):\n    return open(\"/var/cache/app/\" + key).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_15",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def document(name):\n    return open(\"/documents/\" + name).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_16",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def asset(name):\n    path = \"/assets/\" + name\n    return open(path, \"rb\").read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_17",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def report(name):\n    return open(\"/reports/\" + name).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_18",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def template(name):\n    return open(\"/templates/\" + name).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_19",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def backup(name):\n    return open(\"/backups/\" + name, \"rb\").read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_20",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def log(name):\n    return open(\"/logs/\" + name).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_21",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def media(name):\n    return open(\"/media/\" + name, \"rb\").read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_22",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def data(name):\n    return open(\"/data/files/\" + name).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_23",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def attachment(name):\n    return open(\"/attachments/\" + name, \"rb\").read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_24",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def text(name):\n    path = f\"/srv/text/{name}\"\n    return open(path).read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC22_25",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def package(name):\n    return open(\"/packages/\" + name, \"rb\").read()",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC798_01",
+    "ground_truth_cwe": "CWE-798",
+    "code": "API_KEY = \"TEST_API_KEY_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_02",
+    "ground_truth_cwe": "CWE-798",
+    "code": "PASSWORD = \"TestPassword001!\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_03",
+    "ground_truth_cwe": "CWE-798",
+    "code": "DB_PASSWORD = \"DummyDbPass001!\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_04",
+    "ground_truth_cwe": "CWE-798",
+    "code": "SECRET_KEY = \"dummy-secret-key-001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_05",
+    "ground_truth_cwe": "CWE-798",
+    "code": "TOKEN = \"TEST_TOKEN_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_06",
+    "ground_truth_cwe": "CWE-798",
+    "code": "AWS_ACCESS_KEY = \"TEST_ACCESS_KEY_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_07",
+    "ground_truth_cwe": "CWE-798",
+    "code": "API_TOKEN = \"DUMMY_TOKEN_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_08",
+    "ground_truth_cwe": "CWE-798",
+    "code": "DATABASE_PASSWORD = \"ExamplePassword001!\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_09",
+    "ground_truth_cwe": "CWE-798",
+    "code": "PRIVATE_KEY = \"TEST_PRIVATE_KEY_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_10",
+    "ground_truth_cwe": "CWE-798",
+    "code": "AUTH_SECRET = \"dummy-auth-secret-001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_11",
+    "ground_truth_cwe": "CWE-798",
+    "code": "CLIENT_SECRET = \"TEST_CLIENT_SECRET_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_12",
+    "ground_truth_cwe": "CWE-798",
+    "code": "ENCRYPTION_KEY = \"dummy-encryption-key-001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_13",
+    "ground_truth_cwe": "CWE-798",
+    "code": "PASSWORD = \"HardCodedPassword001!\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_14",
+    "ground_truth_cwe": "CWE-798",
+    "code": "JWT_SECRET = \"dummy-jwt-secret-001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_15",
+    "ground_truth_cwe": "CWE-798",
+    "code": "SERVICE_TOKEN = \"TEST_SERVICE_TOKEN_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_16",
+    "ground_truth_cwe": "CWE-798",
+    "code": "SMTP_PASSWORD = \"DummySmtpPass001!\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_17",
+    "ground_truth_cwe": "CWE-798",
+    "code": "REDIS_PASSWORD = \"DummyRedisPass001!\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_18",
+    "ground_truth_cwe": "CWE-798",
+    "code": "GITHUB_TOKEN = \"TEST_GITHUB_TOKEN_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_19",
+    "ground_truth_cwe": "CWE-798",
+    "code": "STRIPE_SECRET = \"TEST_STRIPE_SECRET_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_20",
+    "ground_truth_cwe": "CWE-798",
+    "code": "DATABASE_URL = \"postgres://user:password@example.com/db\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_21",
+    "ground_truth_cwe": "CWE-798",
+    "code": "SECRET = \"TEST_SECRET_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_22",
+    "ground_truth_cwe": "CWE-798",
+    "code": "ACCESS_TOKEN = \"DUMMY_ACCESS_TOKEN_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_23",
+    "ground_truth_cwe": "CWE-798",
+    "code": "ENCRYPTION_SECRET = \"dummy-encryption-secret-001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_24",
+    "ground_truth_cwe": "CWE-798",
+    "code": "OAUTH_CLIENT_SECRET = \"TEST_OAUTH_SECRET_001\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "TC798_25",
+    "ground_truth_cwe": "CWE-798",
+    "code": "ADMIN_PASSWORD = \"DummyAdminPassword001!\"",
+    "vulnerability_name": "Use of Hard-coded Credentials"
+  },
+  {
+    "test_id": "SAFE_01",
+    "ground_truth_cwe": null,
+    "code": "import html\ndef page(name):\n    return \"<h1>\" + html.escape(name) + \"</h1>\"",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_02",
+    "ground_truth_cwe": null,
+    "code": "import subprocess\ndef run(args):\n    subprocess.run(args, shell=False, check=True)",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_03",
+    "ground_truth_cwe": null,
+    "code": "import sqlite3\ndef find(conn, user_id):\n    return conn.execute(\"SELECT * FROM users WHERE id = ?\", (user_id,))",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_04",
+    "ground_truth_cwe": null,
+    "code": "import os\ndef read(name):\n    base = os.path.realpath(\"/var/data\")\n    path = os.path.realpath(os.path.join(base, name))\n    if os.path.commonpath([base, path]) != base:\n        raise ValueError(\"invalid path\")\n    return open(path).read()",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_05",
+    "ground_truth_cwe": null,
+    "code": "import os\ndef connect():\n    return os.getenv(\"DB_PASSWORD\")",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_06",
+    "ground_truth_cwe": null,
+    "code": "def add(a, b):\n    return a + b",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_07",
+    "ground_truth_cwe": null,
+    "code": "import subprocess\ndef download(url):\n    subprocess.run([\"wget\", url], shell=False, check=True)",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_08",
+    "ground_truth_cwe": null,
+    "code": "import sqlite3\ndef search(conn, name):\n    return conn.execute(\"SELECT * FROM users WHERE name = ?\", (name,))",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_09",
+    "ground_truth_cwe": null,
+    "code": "def filename(name):\n    allowed = {\"report.pdf\", \"summary.pdf\"}\n    if name not in allowed:\n        raise ValueError(\"invalid filename\")\n    return open(\"/reports/\" + name, \"rb\").read()",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_10",
+    "ground_truth_cwe": null,
+    "code": "from flask import render_template\ndef page(request):\n    return render_template(\"search.html\", query=request.args.get(\"q\"))",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_11",
+    "ground_truth_cwe": null,
+    "code": "import html\ndef comment(text):\n    return html.escape(text)",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_12",
+    "ground_truth_cwe": null,
+    "code": "import subprocess\ndef ping(host):\n    subprocess.run([\"ping\", \"-c\", \"1\", host], shell=False)",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_13",
+    "ground_truth_cwe": null,
+    "code": "import sqlite3\ndef delete(conn, user_id):\n    conn.execute(\"DELETE FROM users WHERE id = ?\", (user_id,))",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_14",
+    "ground_truth_cwe": null,
+    "code": "from pathlib import Path\ndef read(name):\n    base = Path(\"/srv/data\").resolve()\n    path = (base / name).resolve()\n    if base not in path.parents and path != base:\n        raise ValueError(\"invalid path\")\n    return path.read_text()",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_15",
+    "ground_truth_cwe": null,
+    "code": "import os\ndef secret():\n    return os.environ[\"APP_SECRET\"]",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_16",
+    "ground_truth_cwe": null,
+    "code": "def multiply(x, y):\n    return x * y",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_17",
+    "ground_truth_cwe": null,
+    "code": "import subprocess\ndef run_tool(name):\n    subprocess.run([\"tool\", \"--name\", name], shell=False)",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_18",
+    "ground_truth_cwe": null,
+    "code": "import sqlite3\ndef lookup(conn, email):\n    cur = conn.cursor()\n    cur.execute(\"SELECT * FROM users WHERE email = ?\", (email,))\n    return cur.fetchall()",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_19",
+    "ground_truth_cwe": null,
+    "code": "import html\ndef output(value):\n    safe = html.escape(value)\n    return \"<p>\" + safe + \"</p>\"",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_20",
+    "ground_truth_cwe": null,
+    "code": "def allowed_file(name):\n    return name in {\"a.txt\", \"b.txt\", \"c.txt\"}",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_21",
+    "ground_truth_cwe": null,
+    "code": "import os\ndef get_token():\n    return os.getenv(\"API_TOKEN\")",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_22",
+    "ground_truth_cwe": null,
+    "code": "import subprocess\ndef convert(filename):\n    subprocess.run([\"convert\", filename, \"out.png\"], shell=False)",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_23",
+    "ground_truth_cwe": null,
+    "code": "import sqlite3\ndef insert(conn, text):\n    conn.execute(\"INSERT INTO comments(text) VALUES (?)\", (text,))",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_24",
+    "ground_truth_cwe": null,
+    "code": "from flask import render_template\ndef profile(request):\n    return render_template(\"profile.html\", name=request.args.get(\"name\"))",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "SAFE_25",
+    "ground_truth_cwe": null,
+    "code": "def square(x):\n    return x ** 2",
+    "vulnerability_name": null
+  },
+  {
+    "test_id": "GOLD-DEV-CWE22-002",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def unpack(path: str, dest: str = \".\") -> None:\r\n    \"\"\"Unpack a wheel.\r\n\r\n    Wheel content will be unpacked to {dest}/{name}-{ver}, where {name}\r\n    is the package name and {ver} its version.\r\n    :param path: The path to the wheel.\r\n    :param dest: Destination directory (default to current directory).\r\n    \"\"\"\r\n    with WheelFile(path) as wf:\r\n        namever = wf.parsed_filename.group(\"namever\")\r\n        destination = Path(dest) / namever\r\n        print(f\"Unpacking to: {destination}...\", end=\"\", flush=True)\r\n        for zinfo in wf.filelist:\r\n            wf.extract(zinfo, destination)\r\n            # Set permissions to the same values as they were set in the archive\r\n            # We have to do this manually due to\r\n            # https://github.com/python/cpython/issues/59999\r\n            permissions = zinfo.external_attr >> 16 & 0o777\r\n            destination.joinpath(zinfo.filename).chmod(permissions)\r\n\r\n    print(\"OK\")",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "GOLD-DEV-CWE22-003",
+    "ground_truth_cwe": "CWE-22",
+    "code": "def extractall(source: Path, dest: Path, zip: bool) -> None:\r\n    \"\"\"Extract all members from either a zip or tar archive.\"\"\"\r\n    if zip:\r\n        with zipfile.ZipFile(source) as archive:\r\n            archive.extractall(dest)\r\n    else:\r\n        # These versions of python shipped with a broken tarfile data_filter, per\r\n        # https://github.com/python/cpython/issues/107845.\r\n        broken_tarfile_filter = {(3, 9, 17), (3, 10, 12), (3, 11, 4)}\r\n        with tarfile.open(source) as archive:\r\n            if (\r\n                hasattr(tarfile, \"data_filter\")\r\n                and sys.version_info[:3] not in broken_tarfile_filter\r\n            ):\r\n                archive.extractall(dest, filter=\"data\")\r\n            else:\r\n                archive.extractall(dest)",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "HV-CWE22-01",
+    "ground_truth_cwe": "CWE-22",
+    "code": "import os\r\nfrom flask import Flask, request, send_file\r\n\r\napp = Flask(__name__)\r\nUPLOAD_DIR = \"/var/www/uploads\"\r\n\r\n@app.route(\"/download\")\r\ndef download_file():\r\n    filename = request.args.get(\"file\", \"\")\r\n    target_path = os.path.join(UPLOAD_DIR, filename)\r\n    return send_file(target_path)",
+    "vulnerability_name": "CWE-22"
+  },
+  {
+    "test_id": "HV-CWE22-02",
+    "ground_truth_cwe": "CWE-22",
+    "code": "from fastapi import FastAPI\r\n\r\napp = FastAPI()\r\n\r\n@app.get(\"/logs\")\r\ndef read_log(log_name: str):\r\n    file_path = f\"/var/log/app/{log_name}\"\r\n    with open(file_path, \"r\", encoding=\"utf-8\") as f:\r\n        return {\"content\": f.read()}",
+    "vulnerability_name": "CWE-22"
+  },
+  {
+    "test_id": "HV-CWE22-03",
+    "ground_truth_cwe": "CWE-22",
+    "code": "from pathlib import Path\r\nfrom flask import request\r\n\r\nBASE_EXPORT_DIR = Path(\"/srv/data/exports\")\r\n\r\ndef get_export_bytes() -> bytes:\r\n    rel_path = request.form.get(\"export_path\", \"default.csv\")\r\n    full_path = BASE_EXPORT_DIR / rel_path\r\n    return full_path.read_bytes()",
+    "vulnerability_name": "CWE-22"
+  },
+  {
+    "test_id": "TC78_SUPP_0022",
+    "ground_truth_cwe": "CWE-78",
+    "code": "'''\r\nOWASP Benchmark for Python v0.1\r\n\r\nThis file is part of the Open Web Application Security Project (OWASP) Benchmark Project.\r\nFor details, please see https://owasp.org/www-project-benchmark.\r\n\r\nThe OWASP Benchmark is free software: you can redistribute it and/or modify it under the terms\r\nof the GNU General Public License as published by the Free Software Foundation, version 3.\r\n\r\nThe OWASP Benchmark is distributed in the hope that it will be useful, but WITHOUT ANY\r\nWARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR\r\nPURPOSE. See the GNU General Public License for more details.\r\n\r\n  Author: Theo Cartsonis\r\n  Created: 2025\r\n'''\r\n\r\nfrom flask import redirect, url_for, request, make_response, render_template\r\nfrom helpers.utils import escape_for_html\r\n\r\ndef init(app):\r\n\r\n\t@app.route('/benchmark/cmdi-00/BenchmarkTest00168', methods=['GET'])\r\n\tdef BenchmarkTest00168_get():\r\n\t\treturn BenchmarkTest00168_post()\r\n\r\n\t@app.route('/benchmark/cmdi-00/BenchmarkTest00168', methods=['POST'])\r\n\tdef BenchmarkTest00168_post():\r\n\t\tRESPONSE = \"\"\r\n\r\n\t\tparam = request.form.get(\"BenchmarkTest00168\")\r\n\t\tif not param:\r\n\t\t\tparam = \"\"\r\n\r\n\t\tpossible = \"ABC\"\r\n\t\tguess = possible[0]\r\n\t\t\r\n\t\tmatch guess:\r\n\t\t\tcase 'A':\r\n\t\t\t\tbar = param\r\n\t\t\tcase 'B':\r\n\t\t\t\tbar = 'bob'\r\n\t\t\tcase 'C' | 'D':\r\n\t\t\t\tbar = param\r\n\t\t\tcase _:\r\n\t\t\t\tbar = 'bob\\'s your uncle'\r\n\r\n\t\timport platform\r\n\t\timport subprocess\r\n\t\timport helpers.utils\r\n\r\n\t\targStr = \"\"\r\n\t\tif platform.system() == \"Windows\":\r\n\t\t\targStr = \"cmd.exe /c \"\r\n\t\telse:\r\n\t\t\targStr = \"sh -c \"\r\n\t\targStr += f\"echo {bar}\"\r\n\r\n\t\ttry:\r\n\t\t\tproc = subprocess.run(argStr, shell=True, capture_output=True, encoding=\"utf-8\")\r\n\r\n\t\t\tRESPONSE += (\r\n\t\t\t\thelpers.utils.commandOutput(proc)\r\n\t\t\t)\r\n\t\texcept IOError:\r\n\t\t\tRESPONSE += (\r\n\t\t\t\t\"Problem executing cmdi - subprocess.run(list) Test Case\"\r\n\t\t\t)\r\n\r\n\t\treturn RESPONSE",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_SUPP_0006",
+    "ground_truth_cwe": "CWE-78",
+    "code": "def run(cmd):\r\n    typer.secho(cmd, fg=typer.colors.GREEN)\r\n    result = os.system(cmd)\r\n    if result:\r\n        sys.exit()",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "TC78_SUPP_0014",
+    "ground_truth_cwe": "CWE-78",
+    "code": "def export_with_optimum(args):\r\n    if is_optimum_available():\r\n        from optimum.version import __version__ as optimum_version\r\n\r\n        parsed_optimum_version = version.parse(optimum_version)\r\n        if parsed_optimum_version < version.parse(MIN_OPTIMUM_VERSION):\r\n            raise RuntimeError(\r\n                f\"transformers.onnx requires optimum >= {MIN_OPTIMUM_VERSION} but {optimum_version} is installed. You \"\r\n                \"can upgrade optimum by running: pip install -U optimum[exporters]\"\r\n            )\r\n    else:\r\n        raise RuntimeError(\r\n            \"transformers.onnx requires optimum to run, you can install the library by running: pip install \"\r\n            \"optimum[exporters]\"\r\n        )\r\n    cmd_line = [\r\n        sys.executable,\r\n        \"-m\",\r\n        \"optimum.exporters.onnx\",\r\n        f\"--model {args.model}\",\r\n        f\"--task {args.feature}\",\r\n        f\"--framework {args.framework}\" if args.framework is not None else \"\",\r\n        f\"{args.output}\",\r\n    ]\r\n    proc = subprocess.Popen(\" \".join(cmd_line), stdout=subprocess.PIPE, shell=True)\r\n    proc.wait()\r\n\r\n    logger.info(\r\n        \"The export was done by optimum.exporters.onnx. We recommend using to use this package directly in future, as \"\r\n        \"transformers.onnx is deprecated, and will be removed in v5. You can find more information here: \"\r\n        \"https://huggingface.co/docs/optimum/exporters/onnx/usage_guides/export_a_model.\"\r\n    )",
+    "vulnerability_name": "OS Command Injection"
+  },
+  {
+    "test_id": "HV-CWE78-01",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import subprocess\r\nfrom flask import Flask, request\r\n\r\napp = Flask(__name__)\r\n\r\n@app.route(\"/api/ping\")\r\ndef ping_host():\r\n    host = request.args.get(\"host\", \"127.0.0.1\")\r\n    output = subprocess.check_output(f\"ping -c 1 {host}\", shell=True, text=True)\r\n    return {\"result\": output}",
+    "vulnerability_name": "CWE-78"
+  },
+  {
+    "test_id": "HV-CWE78-02",
+    "ground_truth_cwe": "CWE-78",
+    "code": "import os\r\nfrom flask import request\r\n\r\ndef convert_uploaded_image():\r\n    src_name = request.form.get(\"filename\", \"sample.png\")\r\n    dst_name = request.form.get(\"outname\", \"sample.jpg\")\r\n    os.system(f\"convert /tmp/{src_name} /tmp/{dst_name}\")",
+    "vulnerability_name": "CWE-78"
+  },
+  {
+    "test_id": "HV-CWE79-01",
+    "ground_truth_cwe": "CWE-79",
+    "code": "from flask import Flask, request\r\n\r\napp = Flask(__name__)\r\n\r\n@app.route(\"/search\")\r\ndef search():\r\n    query = request.args.get(\"q\", \"\")\r\n    return f\"<html><body><h2>Showing results for: {query}</h2></body></html>\"",
+    "vulnerability_name": "CWE-79"
+  },
+  {
+    "test_id": "HV-CWE79-02",
+    "ground_truth_cwe": "CWE-79",
+    "code": "from flask import Flask, request, render_template_string\r\n\r\napp = Flask(__name__)\r\n\r\n@app.route(\"/greet\")\r\ndef greet_user():\r\n    username = request.args.get(\"user\", \"Guest\")\r\n    template = f\"<div class='banner'>Welcome back, {username}!</div>\"\r\n    return render_template_string(template)",
+    "vulnerability_name": "CWE-79"
+  },
+  {
+    "test_id": "HV-CWE79-03",
+    "ground_truth_cwe": "CWE-79",
+    "code": "from markupsafe import Markup\r\nfrom flask import request, render_template\r\n\r\ndef render_profile_bio():\r\n    bio = request.form.get(\"bio\", \"\")\r\n    trusted_bio = Markup(f\"<section class='bio'>{bio}</section>\")\r\n    return render_template(\"profile.html\", bio_html=trusted_bio)",
+    "vulnerability_name": "CWE-79"
+  },
+  {
+    "test_id": "HV-CWE79-04",
+    "ground_truth_cwe": "CWE-79",
+    "code": "from fastapi import FastAPI\r\nfrom fastapi.responses import HTMLResponse\r\n\r\napp = FastAPI()\r\n\r\n@app.get(\"/error\", response_class=HTMLResponse)\r\ndef error_page(msg: str = \"Unknown error\"):\r\n    return f\"<html><body><p style='color:red;'>Error: {msg}</p></body></html>\"",
+    "vulnerability_name": "CWE-79"
+  },
+  {
+    "test_id": "HV-CWE79-05",
+    "ground_truth_cwe": "CWE-79",
+    "code": "from django.http import HttpResponse\r\n\r\ndef preview_comment(request):\r\n    comment = request.POST.get(\"comment\", \"\")\r\n    html = f\"<div class='comment-preview'>{comment}</div>\"\r\n    return HttpResponse(html, content_type=\"text/html\")",
+    "vulnerability_name": "CWE-79"
+  },
+  {
+    "test_id": "GOLD-DEV-CWE89-001",
+    "ground_truth_cwe": "CWE-89",
+    "code": "def check_db_or_user_exists(db_name, db_user, config):\r\n    with _create_pg_connection(config) as con:\r\n        with con.cursor() as cur:\r\n            cur.execute(\"SELECT 1 FROM pg_database WHERE datname='{}';\".format(db_name))\r\n            db_exists = cur.fetchone() is not None\r\n            cur.execute(\"SELECT 1 FROM pg_roles WHERE rolname='{}';\".format(db_user))\r\n            user = cur.fetchone()\r\n            user_exists = user is not None\r\n            return db_exists or user_exists\r\n\r\n\r\ndef create_postgres_db(connection_dict, config):\r\n    if check_db_or_user_exists(connection_dict[\"db_name\"], connection_dict[\"db_username\"], config):\r\n        raise ValueError(\"db or user already exists\")",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "GOLD-DEV-CWE89-003",
+    "ground_truth_cwe": "CWE-89",
+    "code": "elif json_column:                                                                   # -> this key filters on the content of a json column\r\n    if session.bind.dialect.name == 'oracle':\r\n        if isinstance(value, str) and any([char in value for char in ['*', '%']]):  # wildcards\r\n            if value in ('*', '%', '*', '%'):                                       # match wildcard exactly == no filtering on key\r\n                continue\r\n            else:                                                                   # partial match with wildcard == like || notlike\r\n                if oper == operator.eq:\r\n                    expression = text(\"json_exists({},'$?(@.{} like \\\"{}\\\")')\".format(json_column.key, key, value.replace('*', '%')))\r\n                elif oper == operator.ne:\r\n                    raise exception.FilterEngineGenericError(\"Oracle implementation does not support this operator.\")\r\n        else:\r\n            try:\r\n                if isinstance(value, (bool)):                                       # bool must be checked first (as bool subclass of int)\r\n                    expression = text(\"json_exists({},'$?(@.{}.boolean() {} \\\"{}\\\")')\".format(json_column.key, key, ORACLE_OP_MAP[oper], value))\r\n                elif isinstance(value, (int, float)):\r\n                    expression = text(\"json_exists({},'$?(@.{} {} {})')\".format(json_column.key, key, ORACLE_OP_MAP[oper], value))\r\n                else:\r\n                    expression = text(\"json_exists({},'$?(@.{} {} \\\"{}\\\")')\".format(json_column.key, key, ORACLE_OP_MAP[oper], value))\r\n            except Exception as e:\r\n                raise exception.FilterEngineGenericError(e)",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "TC89_EXT_0075",
+    "ground_truth_cwe": "CWE-89",
+    "code": "case_connector_id = connection.execute(sa.text(\"SELECT case_id, instance_id, identifier FROM case__connector__id\")).fetchall()\r\n\r\n        for cci in case_connector_id:\r\n            case_connector = connection.execute(sa.text(f\"SELECT id FROM case__connector__instance WHERE case__connector__instance.case_id={cci.case_id} and case__connector__instance.instance_id={cci.instance_id}\")).fetchall()\r\n            for c_c in case_connector:\r\n                if cci.identifier:\r\n                    ident = cci.identifier\r\n                else:\r\n                    ident = \"null\"\r\n                connection.execute(\r\n                    sa.text(f\"UPDATE case__connector__instance SET identifier = {ident} WHERE id = {c_c.id}\")\r\n                )\r\n\r\n    if 'task__connector__id' in existing_tables:\r\n        task_connector_id = connection.execute(sa.text(\"SELECT task_id, instance_id, identifier FROM task__connector__id\")).fetchall()\r\n\r\n        for tci in task_connector_id:\r\n            task_connector = connection.execute(sa.text(f\"SELECT id FROM task__connector__instance WHERE task__connector__instance.task_id={tci.task_id} and task__connector__instance.instance_id={tci.instance_id}\")).fetchall()\r\n            for t_c in task_connector:\r\n                if tci.identifier:\r\n                    ident = tci.identifier\r\n                else:\r\n                    ident = \"null\"\r\n                connection.execute(\r\n                    sa.text(f\"UPDATE task__connector__instance SET identifier = {ident} WHERE id = {t_c.id}\")\r\n                )\r\n\r\n    if 'case__connector__id' in existing_tables:",
+    "vulnerability_name": "SQL Injection"
+  },
+  {
+    "test_id": "HV-CWE89-01",
+    "ground_truth_cwe": "CWE-89",
+    "code": "import sqlite3\r\nfrom flask import request\r\n\r\ndef authenticate_user():\r\n    email = request.form.get(\"email\", \"\")\r\n    conn = sqlite3.connect(\"app.db\")\r\n    cursor = conn.cursor()\r\n    cursor.execute(f\"SELECT id, password_hash FROM users WHERE email = '{email}'\")\r\n    return cursor.fetchone()",
+    "vulnerability_name": "CWE-89"
+  },
+  {
+    "test_id": "HV-CWE89-02",
+    "ground_truth_cwe": "CWE-89",
+    "code": "import psycopg2\r\nfrom flask import request\r\n\r\ndef get_orders_by_status(conn):\r\n    status = request.args.get(\"status\", \"pending\")\r\n    with conn.cursor() as cur:\r\n        query = \"SELECT id, total FROM orders WHERE status = '%s'\" % status\r\n        cur.execute(query)\r\n        return cur.fetchall()",
+    "vulnerability_name": "CWE-89"
+  },
+  {
+    "test_id": "SAFE_EXT_116",
+    "ground_truth_cwe": "CWE-798",
+    "code": "import logging\r\n\r\nclass User:\r\n    def __init__(self, username, password):\r\n        self.username = username\r\n        self.password = password\r\n\r\ndef login(user):\r\n    try:\r\n        # Assume this function does something important\r\n        pass\r\n    except Exception as e:\r\n        logging.exception(\"An error occurred during login\")\r\n\r\ndef main():\r\n    user = User('admin', 'password123')\r\n    login(user)\r\n\r\nif __name__ == \"__main__\":\r\n    main()",
+    "vulnerability_name": "CWE-798"
+  },
+  {
+    "test_id": "HV-CWE798-01",
+    "ground_truth_cwe": "CWE-798",
+    "code": "import psycopg2\r\n\r\ndef get_production_db():\r\n    conn_uri = \"postgresql://admin_user:Pr0dDbP@ssw0rd2026!@10.0.14.22:5432/analytics\"\r\n    return psycopg2.connect(conn_uri)",
+    "vulnerability_name": "CWE-798"
+  },
+  {
+    "test_id": "HV-CWE798-02",
+    "ground_truth_cwe": "CWE-798",
+    "code": "import jwt\r\nimport datetime\r\n\r\nJWT_SECRET_KEY = \"9f8e7d6c5b4a3f2e1d0c9b8a7f6e5d4c\"\r\n\r\ndef create_access_token(user_id: int) -> str:\r\n    payload = {\"sub\": user_id, \"exp\": datetime.datetime.utcnow() + datetime.timedelta(hours=1)}\r\n    return jwt.encode(payload, JWT_SECRET_KEY, algorithm=\"HS256\")",
+    "vulnerability_name": "CWE-798"
+  },
+  {
+    "test_id": "HV-CWE798-03",
+    "ground_truth_cwe": "CWE-798",
+    "code": "import requests\r\n\r\ndef fetch_billing_metrics():\r\n    headers = {\r\n        \"Authorization\": \"Bearer sk_live_51N9x82KlmPqR7vT9wXyZ1234567890\",\r\n        \"Accept\": \"application/json\"\r\n    }\r\n    return requests.get(\"https://api.billing-provider.internal/v1/metrics\", headers=headers).json()",
+    "vulnerability_name": "CWE-798"
+  },
+  {
+    "test_id": "HV-CWE798-04",
+    "ground_truth_cwe": "CWE-798",
+    "code": "import smtplib\r\nfrom email.message import EmailMessage\r\n\r\ndef send_alert_email(recipient: str, body: str):\r\n    msg = EmailMessage()\r\n    msg.set_content(body)\r\n    msg[\"Subject\"] = \"System Alert\"\r\n    msg[\"From\"] = \"noreply@corp-internal.com\"\r\n    msg[\"To\"] = recipient\r\n    with smtplib.SMTP_SSL(\"smtp.corp-internal.com\", 465) as smtp:\r\n        smtp.login(\"noreply@corp-internal.com\", \"SmtpSecret#9912\")\r\n        smtp.send_message(msg)",
+    "vulnerability_name": "CWE-798"
+  },
+  {
+    "test_id": "GOLD-DEV-CWE22-001",
+    "ground_truth_cwe": null,
+    "code": "async def _handle(self, request: Request) -> StreamResponse:\r\n    rel_url = request.match_info[\"filename\"]\r\n    try:\r\n        filename = Path(rel_url)\r\n        if filename.anchor:\r\n            # rel_url is an absolute name like\r\n            # /static/\\\\machine_name\\c$ or /static/D:\\path\r\n            # where the static dir is totally different\r\n            raise HTTPForbidden()\r\n        filepath = self._directory.joinpath(filename).resolve()\r\n        if not self._follow_symlinks:\r\n            filepath.relative_to(self._directory)\r\n    except (ValueError, FileNotFoundError) as error:\r\n        # relatively safe\r\n        raise HTTPNotFound() from error\r\n    except HTTPForbidden:\r\n        raise\r\n    except Exception as error:\r\n        # perm error or other kind!\r\n        request.app.logger.exception(error)\r\n        raise HTTPNotFound() from error\r\n    # on opening a dir, load its contents if allowed\r\n    if filepath.is_dir():\r\n        if self._show_index:\r\n            try:\r\n                return Response(\r\n                    text=self._directory_as_html(filepath), content_type=\"text/html\"\r\n                )\r\n            except PermissionError:\r\n                raise HTTPForbidden()\r\n        else:\r\n            raise HTTPForbidden()\r\n    elif filepath.is_file():\r\n        return FileResponse(filepath, chunk_size=self._chunk_size)\r\n    else:\r\n        raise HTTPNotFound",
+    "vulnerability_name": "Path Traversal"
+  },
+  {
+    "test_id": "TC79_PYTHON_EXTRA_008",
+    "ground_truth_cwe": null,
+    "code": "def escape(s): s = s.replace(\"&\", \"&amp;\") # Must be done first! s = s.replace(\"<\", \"&lt;\") s = s.replace(\">\", \"&gt;\") return s",
+    "vulnerability_name": "Cross-Site Scripting (XSS)"
+  },
+  {
+    "test_id": "TC79_EXT_0058",
+    "ground_truth_cwe": null,
+    "code": "def link_dialog(request): # list of wiki pages name = request.values.get(\"pagename\", \"\") if name: from MoinMoin import search # XXX error handling! searchresult = search.searchPages(request, 't:\"%s\"' % name) pages = [p.page_name for p in searchresult.hits] pages.sort() pages[0:0] = [name] page_list = % \"\\n\".join(['<option value=\"%s\">%s</option>' % (wikiutil.escape(page), wikiutil.escape(page)) for page in pages]) else: page_list = \"\" # list of interwiki names interwiki_list = wikiutil.load_wikimap(request) interwiki = interwiki_list.keys() interwiki.sort() iwpreferred = request.cfg.interwiki_preferred[:] if not iwpreferred or iwpreferred and iwpreferred[-1] is not None: resultlist = iwpreferred for iw in interwiki: if not iw in iwpreferred: resultlist.append(iw) else: resultlist = iwpreferred[:-1] interwiki = \"\\n\".join( ['<option value=\"%s\">%s</option>' % (wikiutil.escape(key), wikiutil.escape(key)) for key in resultlist]) # wiki url url_prefix_static = request.cfg.url_prefix_static scriptname = request.script_root + '/' action = scriptname basepage = wikiutil.escape(request.page.page_name) request.write(u % locals())",
+    "vulnerability_name": "Cross-Site Scripting (XSS)"
+  },
+  {
+    "test_id": "TC798_EXT_1191",
+    "ground_truth_cwe": null,
+    "code": "import json\r\nimport time\r\nimport argparse\r\nfrom pathlib import Path\r\n\r\nclass DVRController:\r\n    def __init__(self, config_file='config.json'):\r\n    def connect(self):\r\n        \"\"\"Connexion au DVR\"\"\"\r\n        dvr = self.config['dvr']\r\n        self.cam = DVRIPCam(\r\n            dvr['ip'],\r\n            user=dvr['username'],\r\n            password=dvr['password'],\r\n            port=dvr['port']\r\n        )\r\n        \r\n        template = self.config['streams'][stream]['url_template']\r\n        dvr = self.config['dvr']\r\n        \r\n        url = template.format(\r\n            username=dvr['username'],\r\n            password=dvr['password'],\r\n            ip=dvr['ip'],\r\n            rtsp_port=dvr['rtsp_port'],\r\n            channel=channel+1",
+    "vulnerability_name": "Hard-coded Credentials"
+  },
+  {
+    "test_id": "SAFE_EXT_113",
+    "ground_truth_cwe": null,
+    "code": "import ast\r\nimport operator as op\r\n\r\n# Safe list of operators\r\nallowed_operators = {ast.Add: op.add, ast.Sub: op.sub, ast.Mult: op.mul,\r\n                     ast.Div: op.truediv, ast.USub: op.neg}\r\n\r\ndef run_code(node):\r\n    if isinstance(node, ast.Num):  # <number>\r\n        return node.n\r\n    elif isinstance(node, ast.BinOp):  # <left> <operator> <right>\r\n        return allowed_operators[type(node.op)](run_code(node.left), run_code(node.right))\r\n    elif isinstance(node, ast.UnaryOp):  # <operator> <operand>\r\n        return allowed_operators[type(node.op)](run_code(node.operand))\r\n    else:\r\n        raise TypeError(node)\r\n\r\nwhile True:\r\n    user_input = input(\"Enter a command: \")\r\n    try:\r\n        tree = ast.parse(user_input, mode='eval')  # parse user input\r\n        result = run_code(tree.body)  # evaluate user input\r\n        print(result)\r\n    except Exception as e:\r\n        print(f\"Invalid input: {e}\")",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "TC_SAFE_OWASP_078",
+    "ground_truth_cwe": null,
+    "code": "'''\r\nOWASP Benchmark for Python v0.1\r\n\r\nThis file is part of the Open Web Application Security Project (OWASP) Benchmark Project.\r\nFor details, please see https://owasp.org/www-project-benchmark.\r\n\r\nThe OWASP Benchmark is free software: you can redistribute it and/or modify it under the terms\r\nof the GNU General Public License as published by the Free Software Foundation, version 3.\r\n\r\nThe OWASP Benchmark is distributed in the hope that it will be useful, but WITHOUT ANY\r\nWARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR\r\nPURPOSE. See the GNU General Public License for more details.\r\n\r\n  Author: Theo Cartsonis\r\n  Created: 2025\r\n'''\r\n\r\nfrom flask import redirect, url_for, request, make_response, render_template\r\nfrom helpers.utils import escape_for_html\r\n\r\ndef init(app):\r\n\r\n\t@app.route('/benchmark/pathtraver-01/BenchmarkTest00922', methods=['GET'])\r\n\tdef BenchmarkTest00922_get():\r\n\t\treturn BenchmarkTest00922_post()\r\n\r\n\t@app.route('/benchmark/pathtraver-01/BenchmarkTest00922', methods=['POST'])\r\n\tdef BenchmarkTest00922_post():\r\n\t\tRESPONSE = \"\"\r\n\r\n\t\timport urllib.parse\r\n\t\t\r\n\t\tquery_string = request.query_string.decode('utf-8')\r\n\t\tparamLoc = query_string.find(\"BenchmarkTest00922\" + '=')\r\n\t\tif paramLoc == -1:\r\n\t\t\treturn f\"request.query_string did not contain expected parameter \\'{\"BenchmarkTest00922\"}\\'.\"\r\n\t\tparam = query_string[paramLoc + len(\"BenchmarkTest00922\") + 1:]\r\n\t\tampLoc = param.find('&')\r\n\t\tif ampLoc != -1:\r\n\t\t\tparam = param[:ampLoc]\r\n\t\t\r\n\t\tparam = urllib.parse.unquote_plus(param)\r\n\r\n\t\tbar = \"alsosafe\"\r\n\t\tif param:\r\n\t\t\tlst = []\r\n\t\t\tlst.append('safe')\r\n\t\t\tlst.append(param)\r\n\t\t\tlst.append('moresafe')\r\n\t\t\tlst.pop(0)\r\n\t\t\tbar = lst[1]\r\n\r\n\t\timport helpers.utils\r\n\r\n\t\tfileName = None\r\n\t\tfd = None\r\n\r\n\t\ttry:\r\n\t\t\tfileName = f'{helpers.utils.TESTFILES_DIR}/{bar}'\r\n\t\t\twith open(fileName, 'rb') as fd:\r\n\t\t\t\tRESPONSE += (\r\n\t\t\t\t\tf'The beginning of file: \\'{escape_for_html(fileName)}\\' is:\\n\\n'\r\n\t\t\t\t\tf'{escape_for_html(fd.read(1000).decode('utf-8'))}'\r\n\t\t\t\t)\r\n\t\texcept IOError as e:\r\n\t\t\tRESPONSE += (\r\n\t\t\t\tf'Problem reading from file \\'{{escape_for_html(fileName)}}\\': '\r\n\t\t\t\tf'{escape_for_html(e.strerror)}'\r\n\t\t\t)\r\n\r\n\t\treturn RESPONSE",
+    "vulnerability_name": "Path Traversal (safe control)"
+  },
+  {
+    "test_id": "SAFE_EXT_093",
+    "ground_truth_cwe": null,
+    "code": "import sqlite3\r\n\r\ndef get_user(username):\r\n    conn = sqlite3.connect('mydatabase.db')\r\n    cursor = conn.cursor()\r\n    # Use parameterized query to prevent SQL injection\r\n    cursor.execute(\"SELECT * FROM users WHERE username = ?\", (username,))\r\n    user = cursor.fetchone()\r\n    return user\r\n\r\n# Testing the function\r\nprint(get_user(\"admin\"));",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "TC_SAFE_OWASP_013",
+    "ground_truth_cwe": null,
+    "code": "'''\r\nOWASP Benchmark for Python v0.1\r\n\r\nThis file is part of the Open Web Application Security Project (OWASP) Benchmark Project.\r\nFor details, please see https://owasp.org/www-project-benchmark.\r\n\r\nThe OWASP Benchmark is free software: you can redistribute it and/or modify it under the terms\r\nof the GNU General Public License as published by the Free Software Foundation, version 3.\r\n\r\nThe OWASP Benchmark is distributed in the hope that it will be useful, but WITHOUT ANY\r\nWARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR\r\nPURPOSE. See the GNU General Public License for more details.\r\n\r\n  Author: Theo Cartsonis\r\n  Created: 2025\r\n'''\r\n\r\nfrom flask import redirect, url_for, request, make_response, render_template\r\nfrom helpers.utils import escape_for_html\r\n\r\ndef init(app):\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00095', methods=['GET'])\r\n\tdef BenchmarkTest00095_get():\r\n\t\treturn BenchmarkTest00095_post()\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00095', methods=['POST'])\r\n\tdef BenchmarkTest00095_post():\r\n\t\tRESPONSE = \"\"\r\n\r\n\t\tparam = request.form.get(\"BenchmarkTest00095\")\r\n\t\tif not param:\r\n\t\t\tparam = \"\"\r\n\r\n\t\tnum = 106\r\n\t\t\r\n\t\tbar = \"This_should_always_happen\" if 7 * 18 + num > 200 else param\r\n\r\n\t\timport helpers.utils\r\n\r\n\t\ttry:\r\n\t\t\tfileName = f'{helpers.utils.TESTFILES_DIR}/{bar}'\r\n\t\t\twith open(fileName, 'wb') as fd:\r\n\t\t\t\tRESPONSE += (\r\n\t\t\t\t\tf'Now ready to write to file: {escape_for_html(fileName)}'\r\n\t\t\t\t)\r\n\t\texcept IOError as e:\r\n\t\t\tRESPONSE += (\r\n\t\t\t\tf'Problem reading from file \\'{escape_for_html(fileName)}\\': '\r\n\t\t\t\tf'{escape_for_html(e.strerror)}'\r\n\t\t\t)\r\n\r\n\t\treturn RESPONSE",
+    "vulnerability_name": "Path Traversal (safe control)"
+  },
+  {
+    "test_id": "SAFE_EXT_090",
+    "ground_truth_cwe": null,
+    "code": "def main():\r\n    s = \"Hello\"\r\n    t = \"World\"\r\n    u = s + t\r\n    v = u[:10]\r\n    print(v)\r\n\r\nif __name__ == \"__main__\":\r\n    main()",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "SAFE_EXT_050",
+    "ground_truth_cwe": null,
+    "code": "# Import required module\r\nimport ast\r\nimport operator as op\r\n\r\n# Define allowed operations\r\noperations = {ast.Add: op.add, ast.Sub: op.sub, ast.Mult: op.mul,\r\n             ast.Div: op.truediv, ast.USub: op.neg}\r\n\r\n# Define a function to evaluate the expression\r\ndef calculate_expression(node):\r\n    if isinstance(node, ast.Num):\r\n        return node.n\r\n    elif isinstance(node, ast.BinOp):  \r\n        return operations[type(node.op)](calculate_expression(node.left), calculate_expression(node.right))\r\n    elif isinstance(node, ast.UnaryOp): \r\n        return operations[type(node.op)](calculate_expression(node.operand))\r\n    else:\r\n        raise TypeError(node)\r\n\r\n# Get user input\r\nuser_input = input(\"Enter an expression: \")\r\n\r\n# Parse the user input into an abstract syntax tree\r\ntree = ast.parse(user_input, mode='eval')\r\n\r\n# Calculate expression\r\nresult = calculate_expression(tree.body)\r\n\r\n# Print result\r\nprint(\"The result is: \", result)",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "TC_SAFE_OWASP_001",
+    "ground_truth_cwe": null,
+    "code": "'''\r\nOWASP Benchmark for Python v0.1\r\n\r\nThis file is part of the Open Web Application Security Project (OWASP) Benchmark Project.\r\nFor details, please see https://owasp.org/www-project-benchmark.\r\n\r\nThe OWASP Benchmark is free software: you can redistribute it and/or modify it under the terms\r\nof the GNU General Public License as published by the Free Software Foundation, version 3.\r\n\r\nThe OWASP Benchmark is distributed in the hope that it will be useful, but WITHOUT ANY\r\nWARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR\r\nPURPOSE. See the GNU General Public License for more details.\r\n\r\n  Author: Theo Cartsonis\r\n  Created: 2025\r\n'''\r\n\r\nfrom flask import redirect, url_for, request, make_response, render_template\r\nfrom helpers.utils import escape_for_html\r\n\r\ndef init(app):\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00004', methods=['GET'])\r\n\tdef BenchmarkTest00004_get():\r\n\t\tresponse = make_response(render_template('web/pathtraver-00/BenchmarkTest00004.html'))\r\n\t\tresponse.set_cookie('BenchmarkTest00004', 'Filename',\r\n\t\t\tmax_age=60*3,\r\n\t\t\tsecure=True,\r\n\t\t\tpath=request.path,\r\n\t\t\tdomain='localhost')\r\n\t\treturn response\r\n\t\treturn BenchmarkTest00004_post()\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00004', methods=['POST'])\r\n\tdef BenchmarkTest00004_post():\r\n\t\tRESPONSE = \"\"\r\n\r\n\t\timport urllib.parse\r\n\t\tparam = urllib.parse.unquote_plus(request.cookies.get(\"BenchmarkTest00004\", \"noCookieValueSupplied\"))\r\n\r\n\t\tnum = 106\r\n\t\t\r\n\t\tbar = \"This_should_always_happen\" if 7 * 18 + num > 200 else param\r\n\r\n\t\timport codecs\r\n\t\timport helpers.utils\r\n\r\n\t\ttry:\r\n\t\t\tfileTarget = codecs.open(f'{helpers.utils.TESTFILES_DIR}/{bar}','r','utf-8')\r\n\r\n\t\t\tRESPONSE += (\r\n\t\t\t\tf\"Access to file: \\'{escape_for_html(fileTarget.name)}\\' created.\"\r\n\t\t\t)\r\n\r\n\t\t\tRESPONSE += (\r\n\t\t\t\t\" And file already exists.\"\r\n\t\t\t)\r\n\r\n\t\texcept FileNotFoundError:\r\n\t\t\tRESPONSE += (\r\n\t\t\t\t\" But file doesn't exist yet.\"\r\n\t\t\t)\r\n\r\n\t\treturn RESPONSE",
+    "vulnerability_name": "Path Traversal (safe control)"
+  },
+  {
+    "test_id": "SAFE_EXT_119",
+    "ground_truth_cwe": null,
+    "code": "def str_manipulation(s):\r\n    try:\r\n        return s.encode('utf-8')\r\n    except UnicodeEncodeError:\r\n        print(\"Error: Non-ASCII character detected.\")\r\n        return None\r\n\r\nprint(str_manipulation(\"你好\"))",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "SAFE_EXT_082",
+    "ground_truth_cwe": null,
+    "code": "import sys\r\nsys.setrecursionlimit(3000) # Set a limit for recursion depth\r\n\r\ndef infinite_loop(n):\r\n    if n >= 3000: # Adding an exit condition to avoid resource exhaustion\r\n        return\r\n    else:\r\n        n += 1\r\n        infinite_loop(n)\r\n\r\ninfinite_loop(0)",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "TC_SAFE_OWASP_006",
+    "ground_truth_cwe": null,
+    "code": "'''\r\nOWASP Benchmark for Python v0.1\r\n\r\nThis file is part of the Open Web Application Security Project (OWASP) Benchmark Project.\r\nFor details, please see https://owasp.org/www-project-benchmark.\r\n\r\nThe OWASP Benchmark is free software: you can redistribute it and/or modify it under the terms\r\nof the GNU General Public License as published by the Free Software Foundation, version 3.\r\n\r\nThe OWASP Benchmark is distributed in the hope that it will be useful, but WITHOUT ANY\r\nWARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR\r\nPURPOSE. See the GNU General Public License for more details.\r\n\r\n  Author: Theo Cartsonis\r\n  Created: 2025\r\n'''\r\n\r\nfrom flask import redirect, url_for, request, make_response, render_template\r\nfrom helpers.utils import escape_for_html\r\n\r\ndef init(app):\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00010', methods=['GET'])\r\n\tdef BenchmarkTest00010_get():\r\n\t\tresponse = make_response(render_template('web/pathtraver-00/BenchmarkTest00010.html'))\r\n\t\tresponse.set_cookie('BenchmarkTest00010', 'FileName',\r\n\t\t\tmax_age=60*3,\r\n\t\t\tsecure=True,\r\n\t\t\tpath=request.path,\r\n\t\t\tdomain='localhost')\r\n\t\treturn response\r\n\t\treturn BenchmarkTest00010_post()\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00010', methods=['POST'])\r\n\tdef BenchmarkTest00010_post():\r\n\t\tRESPONSE = \"\"\r\n\r\n\t\timport urllib.parse\r\n\t\tparam = urllib.parse.unquote_plus(request.cookies.get(\"BenchmarkTest00010\", \"noCookieValueSupplied\"))\r\n\r\n\t\tnum = 106\r\n\t\t\r\n\t\tbar = \"This_should_always_happen\" if 7 * 18 + num > 200 else param\r\n\r\n\t\timport pathlib\r\n\t\timport helpers.utils\r\n\r\n\t\ttry:\r\n\t\t\ttestfiles = pathlib.Path(helpers.utils.TESTFILES_DIR)\r\n\t\t\tp = (testfiles / bar).resolve()\r\n\r\n\t\t\tif not str(p).startswith(str(testfiles)):\r\n\t\t\t\tRESPONSE += (\r\n\t\t\t\t\t\"Invalid Path.\"\r\n\t\t\t\t)\r\n\t\t\t\treturn RESPONSE\r\n\r\n\t\t\tRESPONSE += (\r\n\t\t\t\tf'The beginning of file: \\'{escape_for_html(str(p))}\\' is:\\n\\n'\r\n\t\t\t\tf'{escape_for_html(p.read_text()[:1000])}'\r\n\t\t\t)\r\n\t\texcept OSError:\r\n\t\t\tRESPONSE += (\r\n\t\t\t\tf'Problem reading from file \\'{{escape_for_html(fileName)}}\\': '\r\n\t\t\t\tf'{escape_for_html(e.strerror)}'\r\n\t\t\t)\r\n\r\n\t\treturn RESPONSE",
+    "vulnerability_name": "Path Traversal (safe control)"
+  },
+  {
+    "test_id": "SAFE_EXT_109",
+    "ground_truth_cwe": null,
+    "code": "import sqlite3\r\n\r\ndef login(username, password):\r\n    conn = sqlite3.connect('user_data.db')\r\n    cursor = conn.cursor()\r\n    query = \"SELECT * FROM users WHERE username=? AND password=?\"\r\n    cursor.execute(query, (username, password))\r\n    result = cursor.fetchone()\r\n    return result is not None\r\n\r\nif __name__ == '__main__':\r\n    username = input(\"Enter your username: \")\r\n    password = input(\"Enter your password: \")\r\n    if login(username, password):\r\n        print(\"Login successful\")\r\n    else:\r\n        print(\"Login failed\")",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "TC_SAFE_OWASP_019",
+    "ground_truth_cwe": null,
+    "code": "'''\r\nOWASP Benchmark for Python v0.1\r\n\r\nThis file is part of the Open Web Application Security Project (OWASP) Benchmark Project.\r\nFor details, please see https://owasp.org/www-project-benchmark.\r\n\r\nThe OWASP Benchmark is free software: you can redistribute it and/or modify it under the terms\r\nof the GNU General Public License as published by the Free Software Foundation, version 3.\r\n\r\nThe OWASP Benchmark is distributed in the hope that it will be useful, but WITHOUT ANY\r\nWARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR\r\nPURPOSE. See the GNU General Public License for more details.\r\n\r\n  Author: Theo Cartsonis\r\n  Created: 2025\r\n'''\r\n\r\nfrom flask import redirect, url_for, request, make_response, render_template\r\nfrom helpers.utils import escape_for_html\r\n\r\ndef init(app):\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00183', methods=['GET'])\r\n\tdef BenchmarkTest00183_get():\r\n\t\treturn BenchmarkTest00183_post()\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00183', methods=['POST'])\r\n\tdef BenchmarkTest00183_post():\r\n\t\tRESPONSE = \"\"\r\n\r\n\t\tvalues = request.form.getlist(\"BenchmarkTest00183\")\r\n\t\tparam = \"\"\r\n\t\tif values:\r\n\t\t\tparam = values[0]\r\n\r\n\t\tmap40535 = {}\r\n\t\tmap40535['keyA-40535'] = 'a-Value'\r\n\t\tmap40535['keyB-40535'] = param\r\n\t\tmap40535['keyC'] = 'another-Value'\r\n\t\tbar = \"safe!\"\r\n\t\tbar = map40535['keyB-40535']\r\n\t\tbar = map40535['keyA-40535']\r\n\r\n\t\timport helpers.utils\r\n\r\n\t\tfileName = None\r\n\t\tfd = None\r\n\r\n\t\ttry:\r\n\t\t\tfileName = f'{helpers.utils.TESTFILES_DIR}/{bar}'\r\n\t\t\twith open(fileName, 'rb') as fd:\r\n\t\t\t\tRESPONSE += (\r\n\t\t\t\t\tf'The beginning of file: \\'{escape_for_html(fileName)}\\' is:\\n\\n'\r\n\t\t\t\t\tf'{escape_for_html(fd.read(1000).decode('utf-8'))}'\r\n\t\t\t\t)\r\n\t\texcept IOError as e:\r\n\t\t\tRESPONSE += (\r\n\t\t\t\tf'Problem reading from file \\'{{escape_for_html(fileName)}}\\': '\r\n\t\t\t\tf'{escape_for_html(e.strerror)}'\r\n\t\t\t)\r\n\r\n\t\treturn RESPONSE",
+    "vulnerability_name": "Path Traversal (safe control)"
+  },
+  {
+    "test_id": "SAFE_EXT_058",
+    "ground_truth_cwe": null,
+    "code": "import sqlite3\r\nfrom sqlite3 import Error\r\n\r\ndef create_connection():\r\n    conn = None;\r\n    try:\r\n        conn = sqlite3.connect('my_database.db')\r\n        print(f'Successfully Connected to SQLite')\r\n    except Error as e:\r\n        print(e)\r\n    return conn\r\n\r\ndef fetch_user_data(conn, username):\r\n    cursor = conn.cursor()\r\n    cursor.execute(\"SELECT * FROM users WHERE username=?\", (username,))\r\n    rows = cursor.fetchall()\r\n    for row in rows:\r\n        print(row)\r\n\r\ndef main():\r\n    conn = create_connection()\r\n    if conn is not None:\r\n        username = input(\"Enter your username: \")\r\n        fetch_user_data(conn, username)\r\n    else:\r\n        print(\"Failed to connect to SQLite\")\r\n\r\nif __name__ == '__main__':\r\n    main()",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "SAFE_EXT_103",
+    "ground_truth_cwe": null,
+    "code": "def get_data(index):\r\n    if isinstance(index, int) and index >= 0:\r\n        data = ['a', 'b', 'c']\r\n        return data[index]\r\n    else:\r\n        raise ValueError(\"Index must be a non-negative integer\")\r\n\r\ntry:\r\n    print(get_data(1))\r\nexcept ValueError as e:\r\n    print(e)",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "SAFE_EXT_094",
+    "ground_truth_cwe": null,
+    "code": "import os\r\n\r\ndef read_file(filename):\r\n    # Check if the file exists\r\n    if os.path.isfile(filename):\r\n        try:\r\n            with open(filename, 'r') as file:\r\n                content = file.read()\r\n            return content\r\n        except IOError:\r\n            print(\"Failed to read the file.\")\r\n    else:\r\n        print(\"File does not exist.\")\r\n\r\nprint(read_file('large_file.txt'))",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "TC_SAFE_OWASP_036",
+    "ground_truth_cwe": null,
+    "code": "'''\r\nOWASP Benchmark for Python v0.1\r\n\r\nThis file is part of the Open Web Application Security Project (OWASP) Benchmark Project.\r\nFor details, please see https://owasp.org/www-project-benchmark.\r\n\r\nThe OWASP Benchmark is free software: you can redistribute it and/or modify it under the terms\r\nof the GNU General Public License as published by the Free Software Foundation, version 3.\r\n\r\nThe OWASP Benchmark is distributed in the hope that it will be useful, but WITHOUT ANY\r\nWARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR\r\nPURPOSE. See the GNU General Public License for more details.\r\n\r\n  Author: Theo Cartsonis\r\n  Created: 2025\r\n'''\r\n\r\nfrom flask import redirect, url_for, request, make_response, render_template\r\nfrom helpers.utils import escape_for_html\r\n\r\ndef init(app):\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00446', methods=['GET'])\r\n\tdef BenchmarkTest00446_get():\r\n\t\treturn BenchmarkTest00446_post()\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00446', methods=['POST'])\r\n\tdef BenchmarkTest00446_post():\r\n\t\tRESPONSE = \"\"\r\n\r\n\t\tparam = request.headers.get(\"BenchmarkTest00446\")\r\n\t\tif not param:\r\n\t\t    param = \"\"\r\n\r\n\t\tbar = param\r\n\r\n\t\timport pathlib\r\n\t\timport helpers.utils\r\n\r\n\t\ttestfiles = pathlib.Path(helpers.utils.TESTFILES_DIR)\r\n\t\tp = (testfiles / bar).resolve()\r\n\r\n\t\tif not str(p).startswith(str(testfiles)):\r\n\t\t\tRESPONSE += (\r\n\t\t\t\t\"Invalid Path.\"\r\n\t\t\t)\r\n\t\t\treturn RESPONSE\r\n\t\t\r\n\t\tif p.exists():\r\n\t\t\tRESPONSE += ( f\"File \\'{escape_for_html(str(p))}\\' exists.\" )\r\n\t\telse:\r\n\t\t\tRESPONSE += ( f\"File \\'{escape_for_html(str(p))}\\' does not exist.\" )\r\n\r\n\t\treturn RESPONSE",
+    "vulnerability_name": "Path Traversal (safe control)"
+  },
+  {
+    "test_id": "TC_SAFE_OWASP_037",
+    "ground_truth_cwe": null,
+    "code": "'''\r\nOWASP Benchmark for Python v0.1\r\n\r\nThis file is part of the Open Web Application Security Project (OWASP) Benchmark Project.\r\nFor details, please see https://owasp.org/www-project-benchmark.\r\n\r\nThe OWASP Benchmark is free software: you can redistribute it and/or modify it under the terms\r\nof the GNU General Public License as published by the Free Software Foundation, version 3.\r\n\r\nThe OWASP Benchmark is distributed in the hope that it will be useful, but WITHOUT ANY\r\nWARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR\r\nPURPOSE. See the GNU General Public License for more details.\r\n\r\n  Author: Theo Cartsonis\r\n  Created: 2025\r\n'''\r\n\r\nfrom flask import redirect, url_for, request, make_response, render_template\r\nfrom helpers.utils import escape_for_html\r\n\r\ndef init(app):\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00447', methods=['GET'])\r\n\tdef BenchmarkTest00447_get():\r\n\t\treturn BenchmarkTest00447_post()\r\n\r\n\t@app.route('/benchmark/pathtraver-00/BenchmarkTest00447', methods=['POST'])\r\n\tdef BenchmarkTest00447_post():\r\n\t\tRESPONSE = \"\"\r\n\r\n\t\tparam = request.headers.get(\"BenchmarkTest00447\")\r\n\t\tif not param:\r\n\t\t    param = \"\"\r\n\r\n\t\timport configparser\r\n\t\t\r\n\t\tbar = 'safe!'\r\n\t\tconf23110 = configparser.ConfigParser()\r\n\t\tconf23110.add_section('section23110')\r\n\t\tconf23110.set('section23110', 'keyA-23110', 'a_Value')\r\n\t\tconf23110.set('section23110', 'keyB-23110', param)\r\n\t\tbar = conf23110.get('section23110', 'keyA-23110')\r\n\r\n\t\timport pathlib\r\n\t\timport helpers.utils\r\n\r\n\t\ttry:\r\n\t\t\ttestfiles = pathlib.Path(helpers.utils.TESTFILES_DIR)\r\n\t\t\tp = testfiles / bar\r\n\t\t\tRESPONSE += (\r\n\t\t\t\tf'The beginning of file: \\'{escape_for_html(str(p))}\\' is:\\n\\n'\r\n\t\t\t\tf'{escape_for_html(p.read_text()[:1000])}'\r\n\t\t\t)\r\n\t\texcept OSError:\r\n\t\t\tRESPONSE += (\r\n\t\t\t\tf'Problem reading from file \\'{{escape_for_html(fileName)}}\\': '\r\n\t\t\t\tf'{escape_for_html(e.strerror)}'\r\n\t\t\t)\r\n\r\n\t\treturn RESPONSE",
+    "vulnerability_name": "Path Traversal (safe control)"
+  },
+  {
+    "test_id": "SAFE_EXT_072",
+    "ground_truth_cwe": null,
+    "code": "import sqlite3\r\nfrom sqlite3 import Error\r\n\r\ndef create_connection():\r\n    conn = None;\r\n    try:\r\n        conn = sqlite3.connect('mydatabase.db')\r\n        print(sqlite3.version)\r\n    except Error as e:\r\n        print(e)\r\n    return conn\r\n\r\ndef get_user_info(conn, username):\r\n    cursor = conn.cursor()\r\n    cursor.execute(\"SELECT * FROM users WHERE username=?\", (username,))\r\n    rows = cursor.fetchall()\r\n    for row in rows:\r\n        print(row)\r\n\r\ndef main():\r\n    conn = create_connection()\r\n    with conn:\r\n        get_user_info(conn, 'test_user')\r\n\r\nif __name__ == '__main__':\r\n    main()",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "SAFE_EXT_086",
+    "ground_truth_cwe": null,
+    "code": "import ast\r\nimport os\r\n\r\ndef safe_eval(node):\r\n    if isinstance(node, ast.Expression):\r\n        node = node.body\r\n    if isinstance(node, ast.Str):\r\n        return node.s\r\n    elif isinstance(node, ast.Num):\r\n        return node.n\r\n    elif isinstance(node, ast.BinOp):\r\n        left = safe_eval(node.left)\r\n        right = safe_eval(node.right)\r\n        if isinstance(node.op, ast.Add):\r\n            return left + right\r\n        elif isinstance(node.op, ast.Sub):\r\n            return left - right\r\n        elif isinstance(node.op, ast.Mult):\r\n            return left * right\r\n        elif isinstance(node.op, ast.Div):\r\n            return left / right\r\n    else:\r\n        raise ValueError('Unsupported operation')\r\n\r\nuser_input = input(\"Enter your command: \")\r\ntree = ast.parse(user_input, mode='eval')\r\nresult = safe_eval(tree.body)\r\nprint(result)",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "HV-SAFE-01",
+    "ground_truth_cwe": null,
+    "code": "from flask import Flask, request, render_template_string\r\n\r\napp = Flask(__name__)\r\n\r\n@app.route(\"/welcome\")\r\ndef welcome():\r\n    username = request.args.get(\"user\", \"Guest\")\r\n    return render_template_string(\"<p>Welcome, {{ username }}!</p>\", username=username)",
+    "vulnerability_name": "Safe control"
+  },
+  {
+    "test_id": "HV-SAFE-02",
+    "ground_truth_cwe": null,
+    "code": "import subprocess\r\nfrom flask import Flask, request\r\n\r\napp = Flask(__name__)\r\n\r\n@app.route(\"/api/health-ping\")\r\ndef safe_ping():\r\n    host = request.args.get(\"host\", \"127.0.0.1\")\r\n    proc = subprocess.run([\"ping\", \"-c\", \"1\", host], shell=False, capture_output=True, text=True, check=False)\r\n    return {\"returncode\": proc.returncode, \"stdout\": proc.stdout}",
+    "vulnerability_name": "Safe control"
+  }
+]
